@@ -1,0 +1,78 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom, #1e293b, #0f172a);
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+}
+
+.header {
+    -fx-background-color: linear-gradient(to right, #ff0000, #ff4d4d);
+    -fx-padding: 25;
+}
+
+.title {
+    -fx-text-fill: white;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+
+.subtitle {
+    -fx-text-fill: #eeeeee;
+    -fx-font-size: 15px;
+}
+
+.label {
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+}
+
+.text-field {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #cccccc;
+    -fx-padding: 10;
+}
+
+.combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: black;
+}
+
+.button {
+    -fx-background-color: #ff0000;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 25;
+    -fx-padding: 10 20;
+}
+
+.button:hover {
+    -fx-background-color: #cc0000;
+}
+
+.radio-button {
+    -fx-text-fill: white;
+}
+
+.progress-bar {
+    -fx-pref-height: 12;
+}
+
+.progress-bar .bar {
+    -fx-background-color: #ff0000;
+}
+
+.scroll-pane {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
