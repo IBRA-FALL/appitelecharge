@@ -5,13 +5,18 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.scene.image.Image;
 import javafx.stage.Stage;
-
+import javafx.scene.image.Image;
 import java.io.IOException;
 
 public class Main extends Application {
 
     @Override
     public void start(Stage stage) throws IOException {
+        stage.getIcons().add(
+                new Image(getClass().getResourceAsStream("/icons/youtube.ico"))
+        );
+
+        stage.setTitle("YouTube Downloader Pro");
 
         FXMLLoader loader = new FXMLLoader(
                 getClass().getResource("/view.fxml")
@@ -39,6 +44,7 @@ public class Main extends Application {
         stage.setScene(scene);
         stage.show();
     }
+
 
     public static void main(String[] args) {
         launch(args);

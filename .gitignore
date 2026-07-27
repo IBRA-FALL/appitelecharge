@@ -59,3 +59,5 @@ installer/
 
 # JAR générés
 *.jar
+runtime/
+installer*/
